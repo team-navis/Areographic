@@ -4,6 +4,7 @@
 
 A layered, integrated view of Mars surface data that helps astronauts plan and carry out a Marswalk in search of potential biosignatures, from route planning in the habitat to the helmet HUD in the field.
 
+- 🏆 **Tech Innovator Recognition** at NASA Space Apps Seoul 2026 (local award).
 - **Live demo:** <https://team-navis.github.io/Areographic/> (desktop browser with WebGL2; press Enter on the start screen)
 - **Challenge:** NASA Space Apps Challenge 2026, "Interplanetary Survival Guide: Martian Map". Seoul event, 14 to 15 November 2026 KST.
 - **Sources and licenses:** [docs/REFERENCES.md](docs/REFERENCES.md)
