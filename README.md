@@ -1,8 +1,6 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="public/assets/brand/logo-light.webp">
-    <img src="public/assets/brand/logo.webp" alt="Areographic (AI-generated logo)" width="420">
-  </picture>
+  <a href="public/assets/brand/logo.webp#gh-light-mode-only"><img src="public/assets/brand/logo.webp#gh-light-mode-only" alt="Areographic (AI-generated logo)" width="420"></a>
+  <a href="public/assets/brand/logo-light.webp#gh-dark-mode-only"><img src="public/assets/brand/logo-light.webp#gh-dark-mode-only" alt="Areographic (AI-generated logo)" width="420"></a>
 </p>
 
 # Areographic
