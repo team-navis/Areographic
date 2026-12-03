@@ -2,7 +2,7 @@
 
 # Areographic
 
-Areographic is a browser-based Marswalk simulator. Plan a route using NASA Mars data, then follow it through a helmet display and record observations of potential biosignatures.
+Areographic is a browser-based decision support prototype (not a validated service) for potential biosignature observations on Mars: a crew plans a Marswalk in Jezero crater from open NASA data on a habitat display, then carries it out on a helmet HUD.
 
 **Tech Innovator Recognition** at NASA Space Apps Seoul 2026 (local award), awarded to team navis for the Interplanetary Survival Guide: Martian Map challenge.
 
@@ -20,7 +20,7 @@ Telemetry and sampling are simulated. The prototype does not detect life or cert
 ## Documentation
 
 - [Project overview and screenshots](docs/PROJECT.md): technical walkthrough with design intent, mission walkthrough, data, limits and AI disclosure.
-- [Project text archive](docs/SUBMISSION.md): the team-authored English project text as saved on 15 November 2026, with links to two pre-submission review captures. It has not been verified against the accepted final submission.
+- [Submission page archive](docs/SUBMISSION.md): the team-authored Summary and Project Details with their eight inline screenshots, extracted unchanged from a saved HTML copy of the submission page.
 - [Data sources and asset terms](docs/REFERENCES.md) and [team code and documentation license](LICENSE).
 - [Deployment](docs/deployment.md) and [development history](docs/DEVELOPMENT-HISTORY.md).
 
