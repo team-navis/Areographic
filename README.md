@@ -19,7 +19,8 @@ Telemetry and sampling are simulated. The prototype does not detect life or cert
 
 ## Documentation
 
-- [Project overview and screenshots](docs/PROJECT.md): design intent, mission walkthrough, data, limits and AI disclosure.
+- [Project overview and screenshots](docs/PROJECT.md): technical walkthrough with design intent, mission walkthrough, data, limits and AI disclosure.
+- [Project text archive](docs/SUBMISSION.md): the team-authored English project text as saved on 15 November 2026, with links to two pre-submission review captures. It has not been verified against the accepted final submission.
 - [Data sources and asset terms](docs/REFERENCES.md) and [team code and documentation license](LICENSE).
 - [Deployment](docs/deployment.md) and [development history](docs/DEVELOPMENT-HISTORY.md).
 
