@@ -1,4 +1,9 @@
-<p align="center"><img src="public/assets/brand/logo.webp" alt="Areographic (AI-generated logo)" width="420" /></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="public/assets/brand/logo-light.webp">
+    <img src="public/assets/brand/logo.webp" alt="Areographic (AI-generated logo)" width="420">
+  </picture>
+</p>
 
 # Areographic
 
